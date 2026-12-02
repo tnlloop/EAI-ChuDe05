@@ -48,11 +48,7 @@ Sau khi chạy:
 - Mỗi dịch vụ có `GET /health`, API xem bản ghi (`GET /enrollments`, `/fees`, `/notifications`) và `GET /logs?registrationId=`.
 - Mỗi dịch vụ chạy độc lập, không gọi dịch vụ khác; cổng đọc từ `.env`.
 
-## Phân nhánh
-
-`feature/bao-LMS`, `feature/bao-Finance`, `feature/bao-Notification` (Bảo) · `feature/ly-p2p` (Ly) · `feature/minh-hub` (Minh)
-
 ## Ghi chú
 
-- File JSON dữ liệu/log (`*/backend/data/*.json`) sinh ra khi chạy và **không commit** (đã có trong `.gitignore`); dùng nút **Reset demo** trên giao diện hoặc `DELETE /<tài nguyên>` + `DELETE /logs` để xoá.
+- File JSON dữ liệu/log (`*/backend/data/*.json`) sinh ra khi chạy và **không commit** (đã có trong `.gitignore`); muốn xoá dữ liệu để chạy lại từ đầu thì gọi `DELETE /<tài nguyên>` và `DELETE /logs` (qua Swagger hoặc Postman).
 - Notification chạy ở cổng 3004 (giả định trong tài liệu `Phan_tich_API_EAI`); LMS ở cổng 3002.
