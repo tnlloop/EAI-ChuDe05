@@ -6,13 +6,13 @@ Mô phỏng một luồng nghiệp vụ duy nhất — **đăng ký học phần
 
 ## Các ứng dụng
 
-| Ứng dụng | Thư mục | Backend | Frontend | API chính | Phụ trách |
-|---|---|---|---|---|---|
-| Academic | `academic/` | 3001 | — | `POST /registrations` | Bảo (làm sau) |
-| **LMS** | [`LMS/`](LMS/README.md) | **3002** | **5002** | `POST /enrollments` | Bảo ✅ |
-| **Finance** | [`Finance/`](Finance/README.md) | **3003** | **5003** | `POST /fees` | Bảo ✅ |
-| **Notification** | [`Notification/`](Notification/README.md) | **3004** | **5004** | `POST /notifications` | Bảo ✅ |
-| Integration Hub | `hub/` | 3005 | — | `POST /events` | Minh |
+| Ứng dụng | Thư mục | Backend | Frontend | API chính |
+|---|---|---|---|---|
+| Academic | `academic/` | 3001 | — | `POST /registrations` |
+| **LMS** | [`LMS/`](LMS/README.md) | **3002** | **5002** | `POST /enrollments` |
+| **Finance** | [`Finance/`](Finance/README.md) | **3003** | **5003** | `POST /fees` |
+| **Notification** | [`Notification/`](Notification/README.md) | **3004** | **5004** | `POST /notifications` |
+| Integration Hub | `hub/` | 3005 | — | `POST /events` |
 
 Mỗi ứng dụng (LMS, Finance, Notification) gồm `backend/` (Node.js + Express, lưu file JSON, Swagger tại `/api-docs`) và `frontend/` (React + Vite). Xem README trong từng thư mục để biết chi tiết API, cấu trúc code và cách kiểm thử.
 
