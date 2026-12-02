@@ -40,7 +40,7 @@ Sau khi chạy:
 | Swagger | http://localhost:3002/api-docs | http://localhost:3003/api-docs | http://localhost:3004/api-docs |
 | Health | http://localhost:3002/health | http://localhost:3003/health | http://localhost:3004/health |
 
-## Quy ước chung (hợp đồng API cho cả nhóm)
+## Quy ước chung
 
 - Dữ liệu chung: `registrationId`, `studentId`, `courseId`, `courseName`, `fee`. `registrationId` giữ nguyên xuyên suốt mọi dịch vụ.
 - Khuôn phản hồi: thành công `{ success: true, service, registrationId, message, data }`; lỗi `{ success: false, service, registrationId, error: { code, message } }`.
