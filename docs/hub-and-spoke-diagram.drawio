@@ -1,0 +1,72 @@
+<mxfile host="app.diagrams.net" modified="2026-12-05T16:45:00.000Z" agent="Antigravity" version="24.7.17">
+  <diagram id="hub-and-spoke-basic" name="1. Co ban (3 lien ket)">
+    <mxGraphModel dx="1000" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="650" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title1" value="KIEN TRUC HUB-AND-SPOKE — GIAI DOAN CO BAN (3 LIEN KET)" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=16;fontColor=#1e293b;" vertex="1" parent="1">
+          <mxGeometry x="220" y="30" width="640" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="acad1" value="Academic Service&#xa;Port: 3001&#xa;POST /registrations&#xa;(module: academic/hub.js)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="80" y="220" width="210" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="hub1" value="Integration Hub&#xa;Port: 3005&#xa;POST /events&#xa;GET /health, /routes, /logs" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="430" y="185" width="210" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="lms1" value="LMS Service&#xa;Port: 3002&#xa;POST /enrollments" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="790" y="130" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="fin1" value="Finance Service&#xa;Port: 3003&#xa;POST /fees" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="790" y="310" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="1. POST /events&#xa;{registrationId, studentId, courseId, courseName, fee}" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#2563eb;" edge="1" parent="1" source="acad1" target="hub1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="2. POST /enrollments" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#16a34a;" edge="1" parent="1" source="hub1" target="lms1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="3. POST /fees" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#16a34a;" edge="1" parent="1" source="hub1" target="fin1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="hub-and-spoke-extended" name="2. Mo rong Notification (4 lien ket)">
+    <mxGraphModel dx="1000" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="650" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title2" value="KIEN TRUC HUB-AND-SPOKE — MO RONG NOTIFICATION (4 LIEN KET)" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=16;fontColor=#1e293b;" vertex="1" parent="1">
+          <mxGeometry x="210" y="30" width="660" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="acad2" value="Academic Service&#xa;Port: 3001&#xa;(KHONG DOI CODE)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="80" y="250" width="210" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="hub2" value="Integration Hub&#xa;Port: 3005&#xa;POST /events&#xa;(ENABLE_NOTIFICATION=true)" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="430" y="210" width="220" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="lms2" value="LMS Service&#xa;Port: 3002&#xa;POST /enrollments" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="790" y="100" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="fin2" value="Finance Service&#xa;Port: 3003&#xa;POST /fees" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="790" y="255" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="not2" value="Notification Service&#xa;Port: 3004&#xa;POST /notifications" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f3e8ff;strokeColor=#9333ea;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="790" y="410" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e21" value="1. POST /events" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#2563eb;" edge="1" parent="1" source="acad2" target="hub2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e22" value="2. POST /enrollments" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#16a34a;" edge="1" parent="1" source="hub2" target="lms2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" value="3. POST /fees" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#16a34a;" edge="1" parent="1" source="hub2" target="fin2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e24" value="4. POST /notifications&#xa;(+ eventType)" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#9333ea;" edge="1" parent="1" source="hub2" target="not2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
