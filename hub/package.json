@@ -1,0 +1,20 @@
+{
+  "name": "integration-hub",
+  "version": "1.0.0",
+  "description": "Integration Hub service (port 3005) - EAI Chu de 05: Hub-and-Spoke",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node scripts/run-tests.js",
+    "mock:targets": "node scripts/start-mock-targets.js"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2"
+  }
+}
