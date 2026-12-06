@@ -5,6 +5,8 @@ dist/
 *.tmp
 *.corrupt-*
 
-# Dữ liệu JSON sinh ra khi chạy (mỗi người có bộ riêng)
+# Du lieu JSON sinh ra khi chay (khong commit)
 **/backend/data/*.json
 !**/backend/data/.gitkeep
+hub/data/*.json
+!hub/data/.gitkeep
