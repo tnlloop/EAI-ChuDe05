@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+*.log
+*.tmp
+*.corrupt-*
+
+# Dữ liệu JSON sinh ra khi chạy (mỗi người có bộ riêng)
+**/backend/data/*.json
+!**/backend/data/.gitkeep
